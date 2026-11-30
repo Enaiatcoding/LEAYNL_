@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn English As Your Native Language</title>
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Vazirmatn:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">
+    <img src="logo.png" alt="LEAYNL logo" width="48" height="48">
+    <span>Learn English As Your Native Language<small class="fa">انگلیسی را مثل زبان مادری تان بیاموزید</small></span>
+  </a>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#vocab">Vocabulary</a>
+    <a href="#grammar">Grammar</a>
+    <a href="#phrases">Phrases</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#about">About</a>
+  </nav>
+  <button class="btn alt themebtn" data-open="theme">🎨 Theme</button>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer>© <span id="year"></span> Learn English As Your Native Language · Created by Enaiat</footer>
+<dialog id="themedlg" aria-label="Choose a theme">
+  <div class="dlg-head"><h3>Themes <span class="fa">پوسته‌ها</span></h3><button class="icon" data-close="theme" aria-label="Close">✕</button></div>
+  <div class="catgrid" id="themegrid"></div>
+</dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
